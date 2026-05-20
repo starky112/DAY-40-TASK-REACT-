@@ -1,0 +1,13 @@
+
+import React from "react";
+import OnSubmit from "./OnSubmit";
+
+function App() {
+  return (
+    <div>
+      <OnSubmit />
+    </div>
+  );
+}
+
+export default App;
